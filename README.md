@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=panasareddy" alt="panasareddy" /></a> </p>
 
-- 🔭 I’m currently working on **SQL & power BI Projects**
+- 🔭 I’m currently working on [SQL & power BI Projects](https://panasaportfolio.netlify.app/)
 
 - 🌱 I’m currently learning **Pandas for Database and AI**
 
@@ -13,7 +13,7 @@
 
 - 🤝 I’m looking for help with **Big Corporates who can hep me to improve my skills and more exposure**
 
-- 👨‍💻 All of my projects are available at [https://panasaportfolio.netlify.app](https://panasaportfolio.netlify.app)
+- 👨‍💻 All of my projects are available at [https://beacons.ai/panasa](https://beacons.ai/panasa)
 
 - 💬 Ask me about **AI App building**
 
@@ -33,4 +33,3 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=panasareddy&show_icons=true&locale=en&layout=compact" alt="panasareddy" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=panasareddy&show_icons=true&locale=en" alt="panasareddy" /></p>
-s.vercel.app/api?username=panasareddy&show_icons=true&locale=en" alt="panasareddy" /></p>
