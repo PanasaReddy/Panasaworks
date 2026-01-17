@@ -1,31 +1,36 @@
-# Hi there, I’m Panasa 👋
+<h1 align="center">Hi 👋, I'm Panasa</h1>
+<h3 align="center">A passionate Finance AI & Automations from India</h3>
 
-I build systems that solve business problems at the intersection of finance, data, and automation.
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=panasareddy&label=Profile%20views&color=0e75b6&style=flat" alt="panasareddy" /> </p>
 
-My work spans financial workflows, automated tooling, data intelligence, and web-based systems. Every project here is aimed at driving clarity and impact rather than just being a demo.
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=panasareddy" alt="panasareddy" /></a> </p>
 
-## What I focus on
-- Finance and accounting automation
-- Data pipelines, analysis, and reporting
-- Backend services and APIs
-- Intelligent scripts and tooling
-- Web apps that make processes faster and reliable
+- 🔭 I’m currently working on **SQL & power BI Projects**
 
-## Why this repo exists
-This space is a consolidated view of all meaningful work spanning prototypes, real implementations, and reusable libraries. It is organized for clarity so you can explore by domain or tech stack.
+- 🌱 I’m currently learning **Pandas for Database and AI**
 
-## Structure
-Each project folder includes:
-- Source code
-- Configuration and setup details
-- A guide to run or test it
-- Notes on why and how it was built
+- 👯 I’m looking to collaborate on **AI and Automations builders in Finance**
 
-## Selected highlights
-See the full portfolio site for curated projects, demos, and context:  
-https://panasaportfolio.netlify.app
+- 🤝 I’m looking for help with **Big Corporates who can hep me to improve my skills and more exposure**
 
-## What’s next
-This profile and these projects are always evolving. Expect active updates, improvements, and additions as new problems get solved.
+- 👨‍💻 All of my projects are available at [https://panasaportfolio.netlify.app](https://panasaportfolio.netlify.app)
 
-Thanks for stopping by 👇
+- 💬 Ask me about **AI App building**
+
+- 📫 How to reach me **panasarohit1@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/kamsani panasa reddy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kamsani panasa reddy" height="30" width="40" /></a>
+<a href="https://fb.com/kamsani panasa reddy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="kamsani panasa reddy" height="30" width="40" /></a>
+<a href="https://instagram.com/panasaaa__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="panasaaa__" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/panasareddy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="panasareddy" height="30" width="40" /></a>
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=panasareddy&show_icons=true&locale=en&layout=compact" alt="panasareddy" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=panasareddy&show_icons=true&locale=en" alt="panasareddy" /></p>
+s.vercel.app/api?username=panasareddy&show_icons=true&locale=en" alt="panasareddy" /></p>
